@@ -1,3 +1,11 @@
+書籍一覧画面表示に使う予定
+
+## Request
+```
+GET /books
+```
+
+## Response
 ```
 [
   {
