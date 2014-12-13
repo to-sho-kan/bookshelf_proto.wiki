@@ -9,14 +9,14 @@ GET /books
 ```json
 [
   {
-    'id': 123,
-    'title': 'book_title',
-    'author': 'someone'
+    "id": 123,
+    "title": "book_title",
+    "author": "someone"
   },
   {
-    'id': 124,
-    'title': 'hogehoge',
-    'author': 'whooooo?'
+    "id": 124,
+    "title": "hogehoge",
+    "author": "whooooo?"
   }
 ]
 ```
