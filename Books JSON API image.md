@@ -6,7 +6,7 @@ GET /books
 ```
 
 ## Response
-```
+```json
 [
   {
     'id': 123,
