@@ -33,5 +33,5 @@ GET /books
 |title     |タイトル、必須|
 |author    |著者、必須    |
 |publisher |出版社、必須|
-|issue_date|発行年月日、必須|
+|issue_date|発行日、必須|
 |status    |状態、必須|
