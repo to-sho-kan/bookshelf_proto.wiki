@@ -13,7 +13,7 @@ GET /books
     "title": "book_title",
     "author": "someone",
     "publisher": "someone",
-    "issue_on": "2015-01-01",
+    "issue_date": "2015-01-01",
     "status": "1"
   },
   {
@@ -21,7 +21,7 @@ GET /books
     "title": "hogehoge",
     "author": "whooooo?",
     "publisher": "someone",
-    "issue_on": "2000-12-31",
+    "issue_date": "2000-12-31",
     "status": "2"
   }
 ]
