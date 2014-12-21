@@ -19,7 +19,7 @@ GET /books
   {
     "id": 124,
     "title": "hogehoge",
-    "author": "whooooo?"
+    "author": "whooooo?",
     "publisher": "someone",
     "issue_date": "2000-12-31",
     "status": "2"
