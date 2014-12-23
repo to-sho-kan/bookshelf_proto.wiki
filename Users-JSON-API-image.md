@@ -1,9 +1,10 @@
-ユーザ一覧
+# ユーザ一覧
 
 ## Request
 
 ```json
 GET /users
+GET /users.json
 ```
 
 ## Response
@@ -25,4 +26,27 @@ GET /users
     "memo":      "ほげほげほげほげ。。。"
   }
 ]
+```
+
+# ユーザ詳細
+
+## Request
+
+* :id : ユーザID
+
+```json
+GET /users/:id
+GET /users/:id.json
+```
+
+## Response
+
+```json
+{
+  "id":        123,
+  "firstName": "小太郎",
+  "lastName":  "山田",
+  "createdAt": "2014-12-23T06:30:33.239Z",
+  "memo":      "ここはメモよ"
+}
 ```
