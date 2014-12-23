@@ -1,4 +1,4 @@
-書籍一覧画面表示に使う予定
+書籍一覧画面表示に使う
 
 ## Request
 ```
@@ -35,3 +35,33 @@ GET /books
 |publisher |出版社、必須|
 |issueDate|発行日、必須|
 |status    |状態、必須|
+
+書籍詳細画面表示に使う
+
+## Request
+```
+GET /books/:id
+```
+
+## Response
+```json
+[
+  {
+    "id": 123,
+    "title": "book title",
+    "author": "someone",
+    "publisher": "someone",
+    "issueDate": "2015-01-01",
+    "status": "1"
+  }
+]
+```
+
+|フィールド名|内容         |
+|----------|------------|
+|id        |id|
+|title     |タイトル|
+|author    |著者|
+|publisher |出版社|
+|issueDate|発行日|
+|status    |状態|
