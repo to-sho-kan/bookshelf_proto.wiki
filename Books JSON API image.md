@@ -45,16 +45,14 @@ GET /books/:id
 
 ## Response
 ```json
-[
-  {
-    "id": 123,
-    "title": "book title",
-    "author": "someone",
-    "publisher": "someone",
-    "issueDate": "2015-01-01",
-    "status": "1"
-  }
-]
+{
+  "id": 123,
+  "title": "book title",
+  "author": "someone",
+  "publisher": "someone",
+  "issueDate": "2015-01-01",
+  "status": "1"
+}
 ```
 
 |フィールド名|内容         |
