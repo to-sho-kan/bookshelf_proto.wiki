@@ -1,4 +1,4 @@
-書籍一覧画面表示に使う
+# 書籍一覧画面表示に使う
 
 ## Request
 ```
@@ -13,16 +13,14 @@ GET /books
     "title": "book title",
     "author": "someone",
     "publisher": "someone",
-    "issueDate": "2015-01-01",
-    "status": "1"
+    "issueDate": "2015-01-01"
   },
   {
     "id": 124,
     "title": "hogehoge",
     "author": "whooooo?",
     "publisher": "someone",
-    "issueDate": "2000-12-31",
-    "status": "2"
+    "issueDate": "2000-12-31"
   }
 ]
 ```
@@ -34,9 +32,8 @@ GET /books
 |author    |著者、必須    |
 |publisher |出版社、必須|
 |issueDate|発行日、必須|
-|status    |状態、必須|
 
-書籍詳細画面表示に使う
+# 書籍詳細画面表示に使う
 
 ## Request
 ```
@@ -50,16 +47,14 @@ GET /books/:id
   "title": "book title",
   "author": "someone",
   "publisher": "someone",
-  "issueDate": "2015-01-01",
-  "status": "1"
+  "issueDate": "2015-01-01"
 }
 ```
 
 |フィールド名|内容         |
 |----------|------------|
-|id        |id|
-|title     |タイトル|
-|author    |著者|
-|publisher |出版社|
-|issueDate|発行日|
-|status    |状態|
+|id        |id          |
+|title     |タイトル     |
+|author    |著者         |
+|publisher |出版社       |
+|issueDate|発行日        |
