@@ -58,3 +58,10 @@ GET /books/:id
 |author    |著者         |
 |publisher |出版社       |
 |issueDate|発行日        |
+
+----
+## テストデータ作成
+```ruby
+# bin/rails c
+pry(main)> FactoryGirl.create(:book)
+```
