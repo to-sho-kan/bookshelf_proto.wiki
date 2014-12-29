@@ -51,9 +51,9 @@ GET /users/:id.json
 }
 ```
 
+---
 ## テストデータ作り方
-
 ```ruby
-# rails c 内で
-User.create(first_name: '名', last_name: '姓', memo: 'メモ')
+# bin/rails c
+pry(main)> FactoryGirl.create(:book)
 ```
