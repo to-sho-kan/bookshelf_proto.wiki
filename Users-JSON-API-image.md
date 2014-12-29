@@ -55,5 +55,5 @@ GET /users/:id.json
 ## テストデータ作り方
 ```ruby
 # bin/rails c
-pry(main)> FactoryGirl.create(:book)
+pry(main)> FactoryGirl.create(:user)
 ```
