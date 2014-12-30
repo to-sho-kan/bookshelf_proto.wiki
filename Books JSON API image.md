@@ -37,7 +37,7 @@ GET /books
 
 ## Request
 ```
-GET /books/:id
+GET /books/:book_id
 ```
 
 ## Response
@@ -58,6 +58,7 @@ GET /books/:id
 |author    |著者         |
 |publisher |出版社       |
 |issueDate|発行日        |
+
 
 ----
 ## テストデータ作成
