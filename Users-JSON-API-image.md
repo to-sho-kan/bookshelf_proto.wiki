@@ -59,7 +59,7 @@ pry(main)> FactoryGirl.create(:user)
 ```
 
 
-# ユーザ登録画面
+# ユーザ新規登録画面
 
 ## Request
 
