@@ -43,7 +43,7 @@
 		/book/
 		common/bookList.html
 		bookListCtrl
-	4.書籍詳細
+	4.書籍詳細・貸出
 		/book/:bookId/
 		common/bookDetail.html
 		bookDetailCtrl
@@ -73,11 +73,7 @@
 		/profile/:userId/edit/
 		client/profile.html
 		profileEditCtrl
-	4.貸出
-		/borrow/:bookId/
-		client/borrow.html
-		borrowCtrl
-	5.借用中・履歴一覧・返却
+	4.借用中・履歴一覧・返却
 		/rental/:userId/
 		client/rental.html
 		rentalListCtrl
