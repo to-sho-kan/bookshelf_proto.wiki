@@ -114,7 +114,11 @@
 	3.Library(蔵書マスタ)
 	4.Rental(貸借データ)
 
+----
+
 # WebAPI一覧
+
+`/api/xxx` みたいにするかどうかは別途検討しましょう！
 
 ## ログイン・ログアウト
 	1.ログイン
@@ -124,26 +128,41 @@
 
 ## ユーザー
 	1.一覧
-		GET /api/user/
+		GET /users
+		GET /users.json
 	2.詳細
-		GET /api/user/:userId/
+		GET /users/:userId
+		GET /users/:userId.json
 	3.登録
-		POST /api/user/:userId/
-	4.削除
+		POST /users
+		POST /users.json
+	4.登録
+		PATCH /users/:userId
+		PATCH /users/:userId.json
+	5.削除
 
 ## 書籍
 	1.一覧
-		GET /api/book/
+		GET /books
+		GET /books.json
 	2.詳細
-		GET /api/book/:bookId/
+		GET /books/:bookId
+		GET /books/:bookId.json
 	3.登録
-		POST /api/book/:bookId/
-	4.削除
+		POST /books
+		POST /books.json
+	4.更新
+		PATCH /books/:bookId
+		PATCH /books/:bookId.json
+	5.削除
 
 ## 貸借
 	1.一覧
-		GET /api/rental/:userId/
+		GET /users/:userId/books
+		GET /users/:userId/books.json
 	2.借用
-		POST /api/borrow/:bookId/
+		POST /users/:userId/books
+		POST /users/:userId/books.json
 	3.返却
-		POST /api/return/:bookId/
+		PATCH /users/:userId/books/:bookId
+		PATCH /users/:userId/books/:bookId.json
