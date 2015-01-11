@@ -8,13 +8,13 @@ Request
 
 ```
 GET /users/:user_id/books
-GET /users/:user_id/books?state=all
-GET /users/:user_id/books?state=returned
-GET /users/:user_id/books?state=checkout
+GET /users/:user_id/books?status=all
+GET /users/:user_id/books?status=returned
+GET /users/:user_id/books?status=checkout
 ```
 
 ### Parameters:
-* `state` (optional) - 本の状態 (`all` or `returned` or `checkout`) 未指定時 -> `all`
+* `status` (optional) - 本の状態 (`all` or `returned` or `checkout`) 未指定時 -> `all`
 
 Response
 --------
