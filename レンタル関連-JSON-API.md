@@ -1,14 +1,23 @@
-# ユーザが関連している書籍一覧(仮)
+ユーザが関連している書籍一覧(仮)
+==========================
 
-## Request
+Request
+-------
 
 * user_id: ユーザID
 
 ```
 GET /users/:user_id/books
+GET /users/:user_id/books?state=all
+GET /users/:user_id/books?state=returned
+GET /users/:user_id/books?state=checkout
 ```
 
-## Response
+### Parameters:
+* `state` (optional) - 本の状態 (`all` or `returned` or `checkout`) 未指定時 -> `all`
+
+Response
+--------
 ```json
 [
   {
