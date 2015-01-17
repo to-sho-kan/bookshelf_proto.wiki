@@ -108,13 +108,15 @@ PATCH /users/:id
 ```
 
 ## Response
-
+```
+PATCH users/123 の場合
+```
 ```json
 {
   "id":        123,
-  "firstName": "小太郎",
-  "lastName":  "山田",
+  "firstName": "jhon",
+  "lastName":  "qui",
   "createdAt": "2014-12-23T06:30:33.239Z",
-  "memo":      "ここはメモよ"
+  "memo":      "veritatis"
 }
 ```
