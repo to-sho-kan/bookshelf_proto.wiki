@@ -46,3 +46,34 @@ Response
   }
 ]
 ```
+
+ユーザが 借りている/返した 書籍
+==========================
+
+Request
+-------
+
+* user_id: ユーザID
+
+```
+GET /users/:user_id/books/:books_id
+```
+
+### Parameters:
+
+Response
+--------
+```json
+{
+  "id": 123,
+  "title": "Book Title",
+  "author": "someone",
+  "publisher": "somepublisher",
+  "rentals": [
+    {
+      "checkoutDate": "2015-01-01",
+      "returnDate": "",
+    }
+  ]
+}
+```
