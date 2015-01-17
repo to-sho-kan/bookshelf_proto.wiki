@@ -88,3 +88,33 @@ POST /users/
   "memo":      "ここはメモよ"
 }
 ```
+
+# ユーザ更新登録画面
+
+## Request
+
+```
+PATCH /users/:id
+```
+
+## Receave
+
+```json
+{ "user":{
+  "first_name": "jhon",
+  "last_name": "qui",
+  "memo": "veritatis"
+}}
+```
+
+## Response
+
+```json
+{
+  "id":        123,
+  "firstName": "小太郎",
+  "lastName":  "山田",
+  "createdAt": "2014-12-23T06:30:33.239Z",
+  "memo":      "ここはメモよ"
+}
+```
