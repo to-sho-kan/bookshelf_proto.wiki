@@ -28,7 +28,7 @@ Response
     "rentals": [
       {
         "checkoutDate": "2015-01-01",
-        "returnDate": "",
+        "returnDate": null,
       }
     ]
   },
@@ -72,7 +72,7 @@ Response
   "rentals": [
     {
       "checkoutDate": "2015-01-01",
-      "returnDate": "",
+      "returnDate": null,
     }
   ]
 }
