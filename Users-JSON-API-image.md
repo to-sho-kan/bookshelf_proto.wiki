@@ -70,11 +70,11 @@ POST /users/
 ## Receave
 
 ```json
-{
-  "firstName": "小太郎",
-  "lastName":  "山田",
-  "memo":      "ここはメモよ"
-}
+{ "user":{
+  "first_name": "jhon",
+  "last_name": "qui",
+  "memo": "veritatis"
+}}
 ```
 
 ## Response
