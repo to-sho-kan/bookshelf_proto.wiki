@@ -60,28 +60,28 @@ GET /books/:book_id
 |issueDate|発行日        |
 
 
-# 書籍新規登録
-## Request
-```
-POST /books
-```
+<!-- # 書籍新規登録 -->
+<!-- ## Request -->
+<!-- ``` -->
+<!-- POST /books -->
+<!-- ``` -->
 
-## Response
-```json
-{
-  "title": "book title",
-  "author": "someone",
-  "publisher": "someone",
-  "issueDate": "2015-01-01"
-}
-```
+<!-- ## Response -->
+<!-- ```json -->
+<!-- { -->
+<!--   "title": "book title", -->
+<!--   "author": "someone", -->
+<!--   "publisher": "someone", -->
+<!--   "issueDate": "2015-01-01" -->
+<!-- } -->
+<!-- ``` -->
 
-|フィールド名|内容         |
-|----------|------------|
-|title     |タイトル     |
-|author    |著者         |
-|publisher |出版社       |
-|issueDate|発行日        |
+<!-- |フィールド名|内容         | -->
+<!-- |----------|------------| -->
+<!-- |title     |タイトル     | -->
+<!-- |author    |著者         | -->
+<!-- |publisher |出版社       | -->
+<!-- |issueDate|発行日        | -->
 
 
 ----
