@@ -1,4 +1,4 @@
-# 書籍一覧画面
+# 書籍一覧
 
 ## Request
 ```
@@ -33,7 +33,7 @@ GET /books
 |publisher |出版社、必須|
 |issueDate|発行日、必須|
 
-# 書籍詳細画面
+# 書籍詳細
 
 ## Request
 ```
@@ -54,6 +54,30 @@ GET /books/:book_id
 |フィールド名|内容         |
 |----------|------------|
 |id        |id          |
+|title     |タイトル     |
+|author    |著者         |
+|publisher |出版社       |
+|issueDate|発行日        |
+
+
+# 書籍新規登録
+## Request
+```
+POST /books
+```
+
+## Response
+```json
+{
+  "title": "book title",
+  "author": "someone",
+  "publisher": "someone",
+  "issueDate": "2015-01-01"
+}
+```
+
+|フィールド名|内容         |
+|----------|------------|
 |title     |タイトル     |
 |author    |著者         |
 |publisher |出版社       |
