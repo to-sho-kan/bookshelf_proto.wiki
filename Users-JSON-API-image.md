@@ -10,7 +10,7 @@ GET /users.json
 ## Response
 
 ```json
-{ "user" :[
+{ "users" :[
   {
     "id":        123,
     "firstName": "小太郎",
@@ -42,7 +42,7 @@ GET /users/:id.json
 ## Response
 
 ```json
-{ "users": {
+{ "user": {
   "id":        123,
   "firstName": "小太郎",
   "lastName":  "山田",
