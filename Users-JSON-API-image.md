@@ -10,7 +10,7 @@ GET /users.json
 ## Response
 
 ```json
-[
+{ "users" :[
   {
     "id":        123,
     "firstName": "小太郎",
@@ -25,7 +25,7 @@ GET /users.json
     "createdAt": "2014-12-23T06:30:33.239Z",
     "memo":      "ほげほげほげほげ。。。"
   }
-]
+]}
 ```
 
 # ユーザ詳細
@@ -42,13 +42,13 @@ GET /users/:id.json
 ## Response
 
 ```json
-{
+{ "users": {
   "id":        123,
   "firstName": "小太郎",
   "lastName":  "山田",
   "createdAt": "2014-12-23T06:30:33.239Z",
   "memo":      "ここはメモよ"
-}
+}}
 ```
 
 ---
@@ -70,7 +70,7 @@ POST /users/
 ## Receave
 
 ```json
-{ "user":{
+{ "user": {
   "first_name": "jhon",
   "last_name": "qui",
   "memo": "veritatis"
@@ -80,13 +80,13 @@ POST /users/
 ## Response
 
 ```json
-{
+{ user: {
   "id":        123,
   "firstName": "小太郎",
   "lastName":  "山田",
   "createdAt": "2014-12-23T06:30:33.239Z",
   "memo":      "ここはメモよ"
-}
+}}
 ```
 
 # ユーザ更新登録画面
@@ -100,7 +100,7 @@ PATCH /users/:id
 ## Receave
 
 ```json
-{ "user":{
+{ "user": {
   "first_name": "jhon",
   "last_name": "qui",
   "memo": "veritatis"
@@ -112,11 +112,11 @@ PATCH /users/:id
 PATCH users/123 の場合
 ```
 ```json
-{
+{ user: {
   "id":        123,
   "firstName": "jhon",
   "lastName":  "qui",
   "createdAt": "2014-12-23T06:30:33.239Z",
   "memo":      "veritatis"
-}
+}}
 ```
