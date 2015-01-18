@@ -80,7 +80,7 @@ POST /users/
 ## Response
 
 ```json
-{ user: {
+{ "user": {
   "id":        123,
   "firstName": "小太郎",
   "lastName":  "山田",
@@ -112,7 +112,7 @@ PATCH /users/:id
 PATCH users/123 の場合
 ```
 ```json
-{ user: {
+{ "user": {
   "id":        123,
   "firstName": "jhon",
   "lastName":  "qui",
