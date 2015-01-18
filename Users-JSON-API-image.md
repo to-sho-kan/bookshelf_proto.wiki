@@ -10,7 +10,7 @@ GET /users.json
 ## Response
 
 ```json
-{ "users" :[
+{ "user" :[
   {
     "id":        123,
     "firstName": "小太郎",
