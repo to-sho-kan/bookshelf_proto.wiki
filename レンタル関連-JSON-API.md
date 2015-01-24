@@ -54,15 +54,15 @@ Request
 -------
 
 * user_id: ユーザID
+* book_id: 書籍ID
 
 ```
 GET /users/:user_id/books/:books_id
 ```
 
-### Parameters:
-
 Response
 --------
+
 ```json
 {
   "id": 123,
@@ -72,8 +72,13 @@ Response
   "rentals": [
     {
       "checkoutDate": "2015-01-01",
+      "returnDate": "2015-01-07",
+    },
+    {
+      "checkoutDate": "2015-02-01",
       "returnDate": null,
     }
+
   ]
 }
 ```
